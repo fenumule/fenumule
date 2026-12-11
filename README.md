@@ -1,4 +1,4 @@
-## Hi, I'm Fenet Muluken 👋
+# Hi, I'm Fenet Muluken 👋
 ### Software Engineering Student
 ## About Me
 I'm a Software Engineering student at ASTU who enjoys learning how technology works and building useful projects.

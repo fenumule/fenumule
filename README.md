@@ -22,6 +22,16 @@ I'm a Software Engineering student at ASTU who enjoys learning how technology wo
 - Improve my problem-solving skills.
 - Become a skilled full-stack developer.
 - Explore AI and robotics.
+
+## 🚀 Featured Projects
+
+### 🌐 Personal Portfolio Website
+
+A personal website built with HTML, CSS, and JavaScript.
+
+[🔗 View Live Website](https://fenumule.github.io/New-Portifolio/)
+
+[📂 View Source Code](https://github.com/fenumule/New-Portifolio)
 ## 📫 Connect With Me
 
 - GitHub: [@fenumule](https://github.com/fenumule)

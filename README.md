@@ -1,28 +1,28 @@
 # Hi, I'm Fenet Muluken 👋
 ### Software Engineering Student
-## About Me
+## 👨‍💻 About Me
 I'm a Software Engineering student at ASTU who enjoys learning how technology works and building useful projects.
 
-## My Interests
+## 🚀 My Interests
 
 - Web Development
 - Cybersecurity
 - Artificial Intelligence
 - Machine Learning
-## Technologies I'm Learning
+## 🛠️ Technologies I'm Learning
 
 - HTML
 - CSS
 - JavaScript
 - Python
 - Git and GitHub
-## My Goals
+## 🎯 My Goals
 
 - Build real-world software projects.
 - Improve my problem-solving skills.
 - Become a skilled full-stack developer.
 - Explore AI and robotics.
-## Connect With Me
+## 📫 Connect With Me
 
 - GitHub: [@fenumule](https://github.com/fenumule)
 <!--
